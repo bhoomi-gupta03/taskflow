@@ -64,7 +64,10 @@ in_progress with a review note.
 
 ## Run it locally
 
-You need Python 3.10 or newer and Node 18 or newer.
+• Prerequisites: Python 3.10+ and Node 18+.
+• Backend: Navigate to backend, set up a virtual environment, install dependencies from requirements.txt, configure .env (with SECRET_KEY), and launch via uvicorn app.main:app --reload (running at http://localhost:8000, docs at /docs).
+• Frontend: In a second terminal, navigate to frontend, install packages via npm install, set up .env, and run npm run dev (http://localhost:5173).
+• Tests: Run pytest -v inside the backend directory.
 
 Backend:
 
