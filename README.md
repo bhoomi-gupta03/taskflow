@@ -4,8 +4,8 @@ A full-stack task and review workflow tracker. Users register, log in and manage
 review workflow (to do, in progress, in review, done). A reviewer can approve a task or send it back with a
 required note.
 
-**Live demo:** <add your Vercel link here after deploying>
-**API docs:** <add your Render link here>/docs
+**Live demo:** https://taskflow-livid-beta.vercel.app
+**API docs:** https://onrender.com
 
 ## Tech stack
 
